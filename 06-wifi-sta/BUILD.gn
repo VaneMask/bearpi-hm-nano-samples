@@ -1,0 +1,7 @@
+static_library("wifi_sta") {
+    sources = [
+        "wifi_sta.c"
+    ]
+    include_dirs = ["//base/iot_hardware/peripheral/interfaces/kits",
+    "//foundation/communication/wifi_lite/interfaces/wifiservice/",]
+}

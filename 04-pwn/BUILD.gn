@@ -1,0 +1,6 @@
+static_library("pwmled") {
+    sources = [
+        "pwmled.c"
+    ]
+    include_dirs = ["//base/iot_hardware/peripheral/interfaces/kits",]
+}

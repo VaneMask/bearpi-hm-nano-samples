@@ -1,0 +1,6 @@
+static_library("semaphore") {
+    sources = [
+        "semaphore.c"
+    ]
+    include_dirs = ["//base/iot_hardware/peripheral/interfaces/kits",]
+}

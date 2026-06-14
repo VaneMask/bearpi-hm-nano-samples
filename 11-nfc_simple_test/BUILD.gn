@@ -1,0 +1,11 @@
+static_library("nfc_simple_test") {
+    sources = [
+        "nfc_simple_test.c",
+    ]
+    
+    include_dirs = [
+        "//base/iot_hardware/peripheral/interfaces/kits",
+        "//kernel/liteos_m/components/cmsis/2.0",
+        "//utils/native/lite/include",
+    ]
+}

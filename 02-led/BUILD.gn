@@ -1,0 +1,6 @@
+static_library("led_example") {
+    sources = [
+        "led_example.c"
+    ]
+    include_dirs = ["//base/iot_hardware/peripheral/interfaces/kits",]
+}

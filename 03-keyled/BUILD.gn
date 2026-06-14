@@ -1,0 +1,6 @@
+static_library("keyled") {
+    sources = [
+        "keyled.c"
+    ]
+    include_dirs = ["//base/iot_hardware/peripheral/interfaces/kits",]
+}
